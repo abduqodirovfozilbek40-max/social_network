@@ -25,7 +25,12 @@ SECRET_KEY = 'django-insecure-oe(*pj=e19ou+2o=6%b4n%z)&=okywir#=hz7xj7x&ij+k^p7r
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "social-network-kvgc.onrender.com",
+    ".onrender.com",
+    "localhost",
+    "127.0.0.1",]
+
 
 
 # Application definition
